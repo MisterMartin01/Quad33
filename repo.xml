@@ -1,2 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<extensions><details><title lang="EN">Soundfield - QUAD 33</title></details><plugins><plugin name="Quad33" version="0.1.0" minTarget="9.0.0" maxTarget="9.*" category="tools" creator="Soundfield / Martin Presseau" sha="4d3de0f4afa22036d627b35bd7a91fc2be1233be" url="https://github.com/MisterMartin01/Quad33/releases/download/v0.1.0/Quad33-0.1.0.zip" link="https://github.com/MisterMartin01/Quad33"><title lang="EN">QUAD 33</title><desc lang="EN">Vintage Quad 33 / 303 behavioural DSP for Lyrion x86_64 Linux</desc></plugin></plugins></extensions>
+<?xml version='1.0' encoding='utf-8'?>
+<extensions>
+  <details>
+    <title lang="EN">Soundfield - QUAD 33</title>
+  </details>
+  <plugins>
+    <plugin name="Quad33" version="0.1.1" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="0b240ab2c363c43e1a3e794f8b6c65e3d93a572a" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/Quad33-0.1.1.zip" link="https://github.com/MisterMartin01/Quad33">
+      <title lang="EN">QUAD 33</title>
+      <desc lang="EN">Vintage Quad 33 / 303 behavioural DSP for Lyrion x86_64 Linux</desc>
+    </plugin>
+  </plugins>
+</extensions>
