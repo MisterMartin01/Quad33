@@ -4,9 +4,9 @@
     <title lang="EN">Soundfield - QUAD 33</title>
   </details>
   <plugins>
-    <plugin name="Quad33" version="0.1.3" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="fb55fa470c5be9d4610caa0ad9a8e02cd2af4948" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/Quad33-0.1.3.zip" link="https://github.com/MisterMartin01/Quad33">
+    <plugin name="Quad33" version="0.1.4" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="9f3ff7866dc81175889d54211693956f78de1c75" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/Quad33-0.1.4.zip" link="https://github.com/MisterMartin01/Quad33">
       <title lang="EN">QUAD 33</title>
-      <desc lang="EN">Vintage Quad 33 / 303 DSP, expanded audio formats and CUE track offsets, Lyrion Linux x86_64</desc>
+      <desc lang="EN">Photographic vintage Quad 33, FM3 transport, 303 layouts and unchanged v0.1.3 DSP; Lyrion Linux x86_64.</desc>
     </plugin>
   </plugins>
 </extensions>
