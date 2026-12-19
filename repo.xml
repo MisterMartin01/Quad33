@@ -4,9 +4,9 @@
     <title lang="EN">Soundfield - Quad 3</title>
   </details>
   <plugins>
-    <plugin name="Quad33" version="3.0.4" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="b529613679289a58942a5f225483989449df8d8d" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/Quad3-3.0.4.zip" link="https://github.com/MisterMartin01/Quad33">
+    <plugin name="Quad33" version="3.0.5" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="dcc4ea9e66fec8fbeb33be8e9c3303988c4b81fc" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/Quad3-3.0.5.zip" link="https://github.com/MisterMartin01/Quad33">
       <title lang="EN">Quad 3</title>
-      <desc lang="EN">Vintage Quad FM3/33/303 with integrated disc, FM radio and tape source effects; dual skins; Linux x86_64.</desc>
+      <desc lang="EN">Vintage Quad FM3/33/303 with sampled disc, FM radio and tape source effects; dual skins; Linux x86_64.</desc>
     </plugin>
   </plugins>
 </extensions>
