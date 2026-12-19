@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<extensions>
+  <details>
+    <title lang="EN">Soundfield - Quad 3</title>
+  </details>
+  <plugins>
+    <plugin name="Quad33" version="3.0.2" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="d7856b276937c34989c84f53381a9209a512efea" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/Quad3-3.0.2.zip" link="https://github.com/MisterMartin01/Quad33">
+      <title lang="EN">Quad 3</title>
+      <desc lang="EN">Vintage Quad FM3/33/303, selectable raster and vector skins; unchanged DSP; Lyrion Linux x86_64.</desc>
+    </plugin>
+  </plugins>
+</extensions>
