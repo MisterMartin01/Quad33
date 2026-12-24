@@ -1,12 +1,10 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <extensions>
-  <details>
-    <title lang="EN">Soundfield - Quad 3</title>
-  </details>
+  <details><title lang="EN">Soundfield - Quad Suite Player</title></details>
   <plugins>
-    <plugin name="Quad33" version="3.0.10" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="f2bf2398c5c2f5f0f4da7847ddc1e8e5a4474dbd" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/Quad3-3.0.10.zip" link="https://github.com/MisterMartin01/Quad33">
-      <title lang="EN">Quad 3</title>
-      <desc lang="EN">Quad FM3/33/303/405-2, original Phono recordings, sampled FM and tape, independent NULL and three skins; Linux x86_64.</desc>
+    <plugin name="Quad33" version="3.0.21" minTarget="9.0.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" sha="d533ea719a0a82406fbb3eadd338402df9c10479" url="https://raw.githubusercontent.com/MisterMartin01/Quad33/main/QuadSuite-3.0.21.zip" link="https://github.com/MisterMartin01/Quad33">
+      <title lang="EN">Quad Suite Player</title>
+      <desc lang="EN">Quad Suite Player: Vintage, Modern and Limited Edition graphite raster skins; aligned 405 ageing; FM3, 33, 303, 405-2, source effects and NULL. Linux x86_64.</desc>
     </plugin>
   </plugins>
 </extensions>
